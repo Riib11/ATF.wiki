@@ -1,5 +1,7 @@
 ## Introduction
 
-## Filetype
+## Syntax
 
-## Blocks
+### Filetype
+
+### Blocks
